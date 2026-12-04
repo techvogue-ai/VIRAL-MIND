@@ -1,0 +1,55 @@
+{
+  "name": "VIRAL MIND",
+  "version": "1.0.0",
+  "description": "A seven-skill X growth and editorial intelligence system for Meta Muse.",
+  "skills": [
+    {
+      "name": "viral-mind",
+      "title": "VIRAL MIND Orchestrator",
+      "description": "Coordinates research, editorial planning, creation, growth experiments and measurement into one approval-gated X growth workflow.",
+      "folder": "skills/viral-mind"
+    },
+    {
+      "name": "trend-hunter",
+      "title": "Trend Hunter",
+      "description": "Finds timely, relevant X conversations and trend opportunities using verifiable sources and audience fit.",
+      "folder": "skills/trend-hunter"
+    },
+    {
+      "name": "viral-analyst",
+      "title": "Viral Analyst",
+      "description": "Analyzes high-performing posts for hooks, format, audience tension, novelty and share triggers without copying.",
+      "folder": "skills/viral-analyst"
+    },
+    {
+      "name": "content-creator",
+      "title": "Content Creator",
+      "description": "Creates distinctive X posts, threads, replies and quote-post drafts in the user's voice.",
+      "folder": "skills/content-creator"
+    },
+    {
+      "name": "brand-voice",
+      "title": "Brand Voice Guardian",
+      "description": "Preserves the user's identity, editorial taste and language while preventing generic AI copy.",
+      "folder": "skills/brand-voice"
+    },
+    {
+      "name": "growth-hacker",
+      "title": "Growth Hacker",
+      "description": "Improves profile conversion, audience relevance, content distribution and ethical growth experiments.",
+      "folder": "skills/growth-hacker"
+    },
+    {
+      "name": "performance-lab",
+      "title": "Performance Lab",
+      "description": "Reads X analytics and content results, calculates conversion metrics and proposes evidence-based experiments.",
+      "folder": "skills/performance-lab"
+    }
+  ],
+  "install_policy": {
+    "default": "Install all seven skills unless user chooses otherwise.",
+    "credentials": "Never request or store passwords, cookies, API keys or authentication tokens.",
+    "publishing": "Explicit approval required for every public post or account action.",
+    "privacy": "Do not commit private profile data, analytics exports or drafts to this repository."
+  }
+}
